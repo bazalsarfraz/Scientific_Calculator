@@ -21,4 +21,4 @@ A feature-rich scientific calculator built with **HTML, CSS, and JavaScript**! T
 
 ## Preview 🔍
 
-[Click here to view the live demo](https://bazalsarfraz-dev.github.io/Scientific_Calculator/)
+[Click here to view the live demo](https://bazalsarfraz.github.io/Scientific_Calculator/)
